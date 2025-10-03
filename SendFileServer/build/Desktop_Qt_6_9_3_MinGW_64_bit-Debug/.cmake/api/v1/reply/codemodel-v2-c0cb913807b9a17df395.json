@@ -1,0 +1,79 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-72d193a53b100b3f42ed.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "SendFileServer",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "SendFileServer::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-SendFileServer-Debug-90a8e42f212f3b738b2c.json",
+					"name" : "SendFileServer",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "SendFileServer_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-SendFileServer_autogen-Debug-f1fac245916cb1e338e6.json",
+					"name" : "SendFileServer_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "SendFileServer_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-SendFileServer_autogen_timestamp_deps-Debug-717f00334f1755ee1c48.json",
+					"name" : "SendFileServer_autogen_timestamp_deps",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "E:/MyLearningProject/SendFileServer/build/Desktop_Qt_6_9_3_MinGW_64_bit-Debug",
+		"source" : "E:/MyLearningProject/SendFileServer"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}

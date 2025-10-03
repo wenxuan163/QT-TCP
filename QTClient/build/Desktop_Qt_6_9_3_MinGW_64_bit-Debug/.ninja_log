@@ -1,0 +1,9 @@
+# ninja log v6
+3	487	7811739516532657	QTClient_autogen/timestamp	abad21ff3c1a8b47
+3	487	7811739516532657	QTClient_autogen/mocs_compilation.cpp	abad21ff3c1a8b47
+3	487	7811739516532657	E:/MyLearningProject/QTClient/build/Desktop_Qt_6_9_3_MinGW_64_bit-Debug/QTClient_autogen/timestamp	abad21ff3c1a8b47
+3	487	7811739516532657	E:/MyLearningProject/QTClient/build/Desktop_Qt_6_9_3_MinGW_64_bit-Debug/QTClient_autogen/mocs_compilation.cpp	abad21ff3c1a8b47
+496	1910	7811739517372912	CMakeFiles/QTClient.dir/main.cpp.obj	d2eef8a92388d1b6
+492	1915	7811739517359485	CMakeFiles/QTClient.dir/QTClient_autogen/mocs_compilation.cpp.obj	adbcc40f159e6250
+500	2084	7811739517427692	CMakeFiles/QTClient.dir/mainwindow.cpp.obj	ef3f67798a7b3432
+2084	2273	7811739533281217	QTClient.exe	5204f7e1f1a278c0

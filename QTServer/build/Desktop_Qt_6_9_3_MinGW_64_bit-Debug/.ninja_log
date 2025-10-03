@@ -1,0 +1,16 @@
+# ninja log v6
+3	26	7811735807455421	CMakeFiles/clean.additional	ecae2708fa056919
+2045	2227	7811735949166028	QTClient.exe	5204f7e1f1a278c0
+26	36	7811735807710356	clean	fc4490763eed2422
+3	472	7811735932676147	E:/MyLearningProject/QTServer/build/Desktop_Qt_6_9_3_MinGW_64_bit-Debug/QTClient_autogen/mocs_compilation.cpp	6817605bdabadf37
+3	472	7811735932676147	QTClient_autogen/timestamp	6817605bdabadf37
+3	472	7811735932676147	QTClient_autogen/mocs_compilation.cpp	6817605bdabadf37
+3	472	7811735932676147	E:/MyLearningProject/QTServer/build/Desktop_Qt_6_9_3_MinGW_64_bit-Debug/QTClient_autogen/timestamp	6817605bdabadf37
+3	471	7811738076159548	QTServer_autogen/timestamp	ed090be6e76c9c2f
+3	471	7811738076159548	QTServer_autogen/mocs_compilation.cpp	ed090be6e76c9c2f
+3	471	7811738076159548	E:/MyLearningProject/QTServer/build/Desktop_Qt_6_9_3_MinGW_64_bit-Debug/QTServer_autogen/timestamp	ed090be6e76c9c2f
+3	471	7811738076159548	E:/MyLearningProject/QTServer/build/Desktop_Qt_6_9_3_MinGW_64_bit-Debug/QTServer_autogen/mocs_compilation.cpp	ed090be6e76c9c2f
+480	1942	7811738077009712	CMakeFiles/QTServer.dir/main.cpp.obj	2affc142c5929b12
+477	1948	7811738076997269	CMakeFiles/QTServer.dir/QTServer_autogen/mocs_compilation.cpp.obj	ec76e3351f6c79e5
+484	2106	7811738077059783	CMakeFiles/QTServer.dir/mainwindow.cpp.obj	69a89b2bac229f53
+2107	2301	7811738093296131	QTServer.exe	5498e86986290c4f
